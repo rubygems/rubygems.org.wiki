@@ -47,7 +47,7 @@ h3. MySQL
 
 * Continue setup as above, installing dependencies, setting up database.yml, etc.
 
-bq. **Warning:** Gem names are case sensitive (eg. @BlueCloth@ vs. @bluecloth@ 2). MySQL has a @utf8_bin@ collation, but it appears that you still need to do @BINARY name = ?@ for searching. It is recommended that you stick to PostgreSQL >= 8.4.x for development.
+bq. **Warning:** Gem names are case sensitive (eg. @BlueCloth@ vs. @bluecloth@ 2). MySQL has a @utf8_bin@ collation, but it appears that you still need to do @BINARY name = ?@ for searching. It is recommended that you stick to PostgreSQL >= 8.4.x for development. Some tests will also fail if you use MySQL because some queries use SQL functions which don't exist in MySQL.
 
 
 h3. MySQL2

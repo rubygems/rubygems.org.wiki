@@ -10,7 +10,7 @@ We all know that current implementation of RubyGems indexes sucks. It's doesn't 
 6. Anything else?
 
 ### Proposals
-1. Unified Index Format by @y8: https://github.com/rubygems/rubygems/issues/454
+1. [Unified Index Format](https://github.com/rubygems/rubygems/issues/454) by @y8: , see [comment](https://github.com/rubygems/rubygems/issues/454#issuecomment-15639791) & [this gist](https://gist.github.com/y8/26650196c1ceaeb52cb7) to know about the proposal
 2. 
 
 
@@ -21,6 +21,5 @@ We all know that current implementation of RubyGems indexes sucks. It's doesn't 
 
 ### Ideas/Comments/Suggestion
 If you have any Ideas/Comments/Suggestions or any other feedback, add that below
-1. Reduce reliance on server, make the rubygem client smarter. It would help to enable better offline support which is needed when you are travellig or in places where network connectivity is bad or absent 
-2.  what else?
-
+1. Reduce reliance on server, make the rubygem client smarter. It would help to enable better offline support which is needed when  travelling or in places where network connectivity is bad or absent 
+1. what else?

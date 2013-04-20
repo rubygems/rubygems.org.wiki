@@ -33,4 +33,4 @@ We would just default to the latest version if no version is specified, so this 
 
 It would be great to support CORS in addition to JSON-P. Check out the CORS Rack middleware: https://github.com/cyu/rack-cors. —**[@wycats](https://github.com/wycats)**
 
-> +1 for CORS/jsonp support - @j15e
+> +1 for CORS or jsonp support - @j15e

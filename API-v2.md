@@ -32,3 +32,5 @@ I am in complete agreement and plan to implement both of the features you've pro
 We would just default to the latest version if no version is specified, so this header would be optional. —**[@sferik](https://github.com/sferik)**
 
 It would be great to support CORS in addition to JSON-P. Check out the CORS Rack middleware: https://github.com/cyu/rack-cors. —**[@wycats](https://github.com/wycats)**
+
+> +1 for jsonp support - @j15e

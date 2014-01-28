@@ -35,7 +35,6 @@ rake db:create db:migrate
 <pre>
 ENV['S3_KEY']='your s3 account key' 
 ENV['S3_SECRET']='your s3 account secret'
-ENV['HOPTOAD_KEY']='your hoptoad'
 ENV['MAIL_DOMAIN']='example.com'
 ENV['MAIL_PASSWORD']='secret'
 ENV['MAIL_USERNAME']='you@example.com'
@@ -51,6 +50,3 @@ Gemcutter uses Delayed::Job for processing downloads and gem pushes. On the prod
 
 @script/delayed_job -e production start@
 
-If you want to provide the legacy index for @gem mirror@ to work, set up this rake task on a cronjob. On production, it's run nightly.
-
-@rake cron RAILS_ENV=production@

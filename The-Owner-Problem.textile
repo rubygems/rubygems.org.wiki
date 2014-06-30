@@ -36,3 +36,9 @@ h2. Discussion
 Feel free to add your thoughts/idea here (or above) --@qrush
 
 I know you said that the current setup sucks, are there some concrete reasons why? -- @jbarnette
+
+Why not just delegate user and owner management to Github? Simply use Github login and request oauth scope to read all the organizations a user belongs to, then provide a select box to let the user choose whichever Github organization a gem belongs to.
+
+As an added bonus, if the gemspec has a link to its GitHub repo, set the gem owner to the Github repo owner automatically by default as long as the user is a member of the owner organization. 100% zero config groups.
+
+-- @goofrider

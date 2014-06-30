@@ -41,4 +41,4 @@ Why not just delegate user and owner management to Github? Simply use Github log
 
 As an added bonus, if the gemspec has a link to its GitHub repo, set the gem owner to the Github repo owner automatically by default as long as the user is a member of the owner organization. 100% zero config groups.
 
--- @goofrider
+-- @goofrider 2014.06.30

@@ -1,4 +1,4 @@
 See the guides site for more information:
 
-http://guides.rubygems.org/make-your-own-gem/
-http://guides.rubygems.org/publishing/
+"http://guides.rubygems.org/make-your-own-gem/":http://guides.rubygems.org/make-your-own-gem/
+"http://guides.rubygems.org/publishing/":http://guides.rubygems.org/publishing/

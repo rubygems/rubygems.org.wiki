@@ -15,8 +15,6 @@ Deploying the site is fun!
 
 ## Pushing a gem to staging
 
-This should work, but doesn't in RubyGems 1.8.x :(
-
 ```
 gem build some.gemspec
 gem push some-1.0.0.gem --host http://staging.rubygems.org

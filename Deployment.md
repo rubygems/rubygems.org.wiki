@@ -17,6 +17,6 @@ Deploying the site is fun!
 
 ```
 gem build some.gemspec
-gem push some-1.0.0.gem --host http://staging.rubygems.org
-gem list some --clear-sources -raVs http://staging.rubygems.org
+gem push some-1.0.0.gem --host https://staging.rubygems.org
+gem list some --clear-sources -raVs https://staging.rubygems.org
 ```

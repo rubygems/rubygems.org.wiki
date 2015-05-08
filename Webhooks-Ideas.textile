@@ -8,6 +8,7 @@ h1. Existing Services
 
 * "Gem Whisperer":http://gemwhisperer.heroku.com Mobile interface to read the latest gems from RubyGems.org. "Code here.":http://github.com/qrush/gemwhisperer
 * "RailsPlugins.org":http://railsplugins.org/ Keeps the community on track about gem compatibility.
+* "RubyDoc.info":http://www.rubydoc.info Automatically generates library documentation when gems are updated.
 
 (Have one? Add your own!)
 
@@ -37,5 +38,4 @@ Organize watchlists on different categories or tags, get notified on updates! "B
 
 h1. Taken Ideas
 
-* <s>Rdoc'r</s>: Automatic RDoc/YARD generation. Implemented by "RubyDoc.info":http://www.rubydoc.info.
 * <s>Gemfiler</s>: Give the service your @Gemfile@, it will keep it up to date for you and notify you when you should grab new gems. Hopefully will be implemented by "EnvyLabs":http://github.com/envylabs.

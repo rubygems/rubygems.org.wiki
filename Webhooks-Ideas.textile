@@ -1,4 +1,4 @@
-The gem webhook system allows you to receive information in real time when new gems are pushed on RubyGems.org. Read up more about webhooks and the 'programmable web' "here":http://wiki.webhooks.org/.
+The gem webhook system allows you to receive information in real time when new gems are pushed on RubyGems.org. Read up more about webhooks and the 'programmable web' "here":http://www.webhooks.org/.
 
 To get started on one of these, check out the "@gem webhook@ docs":http://rubygems.org/pages/gem_docs#webhook or the "API docs":http://guides.rubygems.org/rubygems-org-api/#webhook-methods.
 

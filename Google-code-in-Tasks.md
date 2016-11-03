@@ -100,19 +100,34 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 
 ### Implement rubygems AMS
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** We tried to introduce [active-model-serializers](https://github.com/rails-api/active_model_serializers) in PR [#1409](https://github.com/rubygems/rubygems.org/pull/1409), however PR got too big. You can checkout what is expected of you in PR [#1464](https://github.com/rubygems/rubygems.org/pull/1464). Checkout [AMS guide](https://github.com/rails-api/active_model_serializers/tree/master/docs).
+
+**Prerequisites:** rails, AMS
+
+**Difficulty Level:** Easy
+
+**Categories:** Code
+
 ### Implement version and dependency AMS
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** We tried to introduce [active-model-serializers](https://github.com/rails-api/active_model_serializers) in PR [#1409](https://github.com/rubygems/rubygems.org/pull/1409), however PR got too big. You can checkout what is expected of you in PR [#1464](https://github.com/rubygems/rubygems.org/pull/1464). Checkout [AMS guide](https://github.com/rails-api/active_model_serializers/tree/master/docs).
+
+**Prerequisites:** rails, AMS
+
+**Difficulty Level:** Easy
+
+**Categories:** Code
+
 ### Implement web_hook AMS
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** We tried to introduce [active-model-serializers](https://github.com/rails-api/active_model_serializers) in PR [#1409](https://github.com/rubygems/rubygems.org/pull/1409), however PR got too big. You can checkout what is expected of you in PR [#1464](https://github.com/rubygems/rubygems.org/pull/1464). Checkout [AMS guide](https://github.com/rails-api/active_model_serializers/tree/master/docs). Read about [complication with web_hook AMS implementation](https://github.com/rubygems/rubygems.org/pull/1409#r77448047) and ask @bf4 verify your implementation.
+
+**Prerequisites:** rails, AMS
+
+**Difficulty Level:** Medium
+
+**Categories:** Code
+
 ### Link to a change log from gem page #578
 
 **Description:**

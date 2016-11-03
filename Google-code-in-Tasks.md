@@ -156,6 +156,8 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 
 **Difficulty Level:** medium
 
+**Categories:** Code
+
 ### Introduce code coverage
 
 **Description:**
@@ -188,12 +190,20 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 **Difficulty Level:**
 ### web_hook refactoring #1434
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** [Our webhook](http://guides.rubygems.org/rubygems-org-api/#webhook-methods) failure rate is unreasonably high (3 failures : 1 success). Checkout issue [#1434](https://github.com/rubygems/rubygems.org/issues/1434). web_hooks table already has a counter for failure. We expect that web_hook is disabled when failure counter has reached a threashold. `/api/v1/web_hooks/fire` will reable the disabled web_hook.
 
-### Create an issue on rubygems.org which gets accepted
+**Prerequisites:** rails, webhooks
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Difficulty Level:** easy
+
+**Categories:** Code
+
+### Opem issues on rubygems.org which gets accepted
+
+**Description:** We would love to know your idea on how we can make rubygems.org better. You can either file a bug report, suggest improvement in an existing feature or suggest a new one. At least one rubygems team member of show support for your issue. We will mark this task complete after you have opened 3 such issues. Get familiar with rubygems ecosystem at guides.rubygems.org
+
+**Prerequisites:** rails, rubygems
+
+**Difficulty Level:** medium
+
+**Categories:** Outreach

@@ -160,35 +160,65 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 
 ### Introduce code coverage
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** [coverall](https://coveralls.io/) is popularly used. Checkout their [rails setup guide](https://coveralls.zendesk.com/hc/en-us/articles/201769485-Ruby-Rails). We would be willing to reconsider our options if you would like to suggest some other service.
+
+**Prerequisites:** coverall, code coverage
+
+**Difficulty Level:** easy
+
+**Categories:** code coverage
+
 ### Increase overall code coverage by more than 2 percent
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** We want to improve our code coverage on rubygems.org. Checkout the missing lines from coverall and write tests for them.
+
+**Prerequisites:** minitest
+
+**Difficulty Level:** Medium
+
+**Categories:** code coverage, testing
+
 ### Research about how to expire user page from cache when user session ends
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** When a user logs out from his session, we expect that his cache gets expired as well. However, this is not how it works at the moment. One can just click back button and see all the cached paged. We want to invalidate user cache which may reveal sensitive information like api key.
+
+**Prerequisites:** rails, caching
+
+**Difficulty Level:** Epic
+
+**Categories:** security
+
 ### Find out if other authentication libraries are vulnerable to script_name or token leak
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** Recently we reported a [XSS bug in will_paginate](https://github.com/mislav/will_paginate/commit/ec9b9851901f8b74adc945302c0520320aaa7ead) and [confirmation token leak on clearance](https://robots.thoughtbot.com/is-your-site-leaking-password-reset-links). We want to verify whether other similar libraries are vulnerable to these attacks.
+
+**Prerequisites:** XSS, authentication
+
+**Difficulty Level:** Medium
+
+**Categories:** security
+
 ### Get thoughtbot/clearance#715 fixed and remove the override in rubygems.org
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** Checkout PR [#1482](https://github.com/rubygems/rubygems.org/pull/1482). We have reported the bug upstream. Confirm with clearance authors that this is something that needs fixing and send a PR. Remove the overridden method from rubygems.org once it gets fixed on clearance.
+
+**Prerequisites:** rails, clearance
+
+**Difficulty Level:** medium
+
+**Categories:** code, outreach
+
 ### Set up your development environment and send us some interesting data we don't know about rubygems
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
-### web_hook refactoring #1434
+**Description:** Aja Hammerly gave a really awesome talk at GORUCO 2016, where she explains how she used [rubygems.org data dump](https://rubygems.org/pages/data). Checkout [Exploring Big Data with rubygems.org Download Data by Aja Hammerly](https://www.youtube.com/watch?v=0mzNNg62_kM). You are free to use any big data analysis tool, however we are sure than even sql queries should enough as well. [Here](https://github.com/rubygems/rubygems.org/blob/master/script/load-pg-dump) is our script to load the data dump in your development environment.
+
+**Prerequisites:** SQL, Big data
+
+**Difficulty Level:** medium
+
+**Categories:** outreach
+
+### Disable failing web_hooks
 
 **Description:** [Our webhook](http://guides.rubygems.org/rubygems-org-api/#webhook-methods) failure rate is unreasonably high (3 failures : 1 success). Checkout issue [#1434](https://github.com/rubygems/rubygems.org/issues/1434). web_hooks table already has a counter for failure. We expect that web_hook is disabled when failure counter has reached a threashold. `/api/v1/web_hooks/fire` will reable the disabled web_hook.
 
@@ -198,7 +228,7 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 
 **Categories:** Code
 
-### Opem issues on rubygems.org which gets accepted
+### Open issues on rubygems.org which gets accepted
 
 **Description:** We would love to know your idea on how we can make rubygems.org better. You can either file a bug report, suggest improvement in an existing feature or suggest a new one. At least one rubygems team member of show support for your issue. We will mark this task complete after you have opened 3 such issues. Get familiar with rubygems ecosystem at guides.rubygems.org
 
@@ -207,3 +237,14 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 **Difficulty Level:** medium
 
 **Categories:** Outreach
+
+### Automate updating versions.list file
+
+**Description:** We expect you to write a [rake task](http://railscasts.com/episodes/66-custom-rake-tasks) and [cap task](http://capistranorb.com/documentation/getting-started/tasks/#)
+ to automate updation of versions.list file. Checkout issue [#1400](https://github.com/rubygems/rubygems.org/issues/1400) for detailed description.
+
+**Prerequisites:** rake tasks, capistrano tasks
+
+**Difficulty Level:** medium
+
+**Categories:** Code, automation

@@ -31,7 +31,9 @@
 
 **Prerequisites:** ruby, rails
 
-**Difficulty Level:**
+**Difficulty Level:** medium
+
+**Categories:** refactoring, quality assurance
 
 ### write a blog about your code in experience on rubygems.org
 
@@ -41,6 +43,8 @@
 
 **Difficulty Level:** easy
 
+**Categories:** Outreach
+
 ### A video tutorial explaining our self help changes
 
 **Description:** [rubygems.org has been pushing towards easier and less delayed help support](http://blog.rubygems.org/2016/05/20/rubygems-org-2016-push.html). We have already finalized one of our self help features. You will need to read PR [#1301](https://github.com/rubygems/rubygems.org/pull/1301). Make a video explaining our users how they can delete their user account and what will it do to their gems.
@@ -49,26 +53,51 @@
 
 **Difficulty Level:** easy
 
-### Research about css compressors #1469
+**Categories:** Outreach
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+### Research about css compressors
+
+**Description:** Read PR [#1469](https://github.com/rubygems/rubygems.org/pull/1469). Find out what other options we have and which one would be best suited for rubygems.org 
+
+**Prerequisites:** None
+
+**Difficulty Level:** easy
+
+**Categories:** Research
+
 ### Correct name argument of statsd_count_success method #1480
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
-### Solve n+1 in Api::V1::VersionsController#show #1450
+**Description:** statsd_count_success method's name argument doesn't need .success suffix. This gets reported as Webhook.perform.success.success and Webhook.perform.success.failure.
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
-### Come up with advantages and suggested used of double or single quotations
+You can read relevant doc here:
+http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astatsd_count_success
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Prerequisites:** ruby
+
+**Difficulty Level:** easy
+
+**Categories:** code
+
+### Solve n+1 in Api::V1::VersionsController#show
+
+**Description:** Read Issue [#1450](https://github.com/rubygems/rubygems.org/issues/1450) and checkout discussion [here](https://github.com/rubygems/rubygems.org/commit/66765d45a4472fb458bf9fa47a83f092941a5016#commitcomment-19480753). Checkout [this blog](https://www.sitepoint.com/silver-bullet-n1-problem/) to better n+1 problem.
+
+**Prerequisites:** rails, SQL
+
+**Difficulty Level:** Epic
+
+**Categories:** Code, Research
+
+### Come up with advantages/disadvantages double or single quotations and fix inconsistency of their usage
+
+**Description:** rubygems.org uses both single quote and double quote strings. [ruby-style-guide](https://github.com/bbatsov/ruby-style-guide) would be good place to start. Once we decide which one do we want to use, we expect that you will fix all the offenses and enable rubocop to check for any further offenses.
+
+**Prerequisites:** rubocop, code style
+
+**Difficulty Level:** easy
+
+**Categories:** quality assurance
+
 ### Implement rubygems AMS
 
 **Description:**

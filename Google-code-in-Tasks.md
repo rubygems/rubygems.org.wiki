@@ -128,21 +128,34 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 
 **Categories:** Code
 
-### Link to a change log from gem page #578
+### Link to a change log from gem page 
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
-### Integrate comments in rubygems blog
+**Description:** We want to encourage rubygems users to maintain a changelog of their gem. You can read details about it on issue [#578](https://github.com/rubygems/rubygems.org/issues/578). PR [#728](https://github.com/rubygems/rubygems.org/pull/728) implementation is very old, however feel free to get the general feel of the feature from the PR. Checkout http://keepachangelog.com/
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Prerequisites:** rails, rubygems
+
+**Difficulty Level:** Medium
+
+**Categories:** Code
+
+### Integrate comments on rubygems blog
+
+**Description:** We blog at http://blog.rubygems.org/. We would like to explore community our option of adding a comment section to our blogs so that our users can share their views recent development on rubygems. Open an issue on https://github.com/rubygems/rubygems.github.com with your planned implementation before you open any PR. Checkout [disqus](https://disqus.com/)
+
+**Prerequisites:** Ruby
+
+**Difficulty Level:** Medium
+
+**Categories:** Research, Code
+
 ### IRC bot integration for slack
 
-**Description:**
-**Prerequisites:**
-**Difficulty Level:**
+**Description:** We are #rubygems on Freenode. Most of our team members hangout in [on slack](https://bundler.slack.com/). We want to integrate an IRC bot into rubygem.org-events channel which would let us know if anyone reaches us on freenode. Checkout: [slack-irc](https://github.com/ekmartin/slack-irc)
+
+**Prerequisites:** slack
+
+**Difficulty Level:** medium
+
 ### Introduce code coverage
 
 **Description:**

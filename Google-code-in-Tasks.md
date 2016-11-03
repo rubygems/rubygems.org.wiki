@@ -6,33 +6,49 @@
 
 
 [1] http://sparkle.psionides.eu/feeds/gitifier/statistics
+
 [2] http://blog.cocoapods.org/Stats/
+
 **Prerequisites:** ruby, rails, stasd
+
 **Difficulty Level:** Epic
+
 **Categories:** Code, Research
 
 ### Implement Analytics class in bundler
 
 **Description:** As of now analytics about gem usage is collected by [user_agent](https://github.com/bundler/bundler/blob/master/lib/bundler/fetcher.rb#L166-L199). It is too long and complicated. The functionality needs to be extracted into an object. Checkout [Replace Method with Method Object](http://refactoring.com/catalog/replaceMethodWithMethodObject.html).
+
 **Prerequisites:** ruby, bundler
+
 **Difficulty Level:** Medium
+
 **Categories:** Code, Refactoring
 
 ### Improve code climate score
 
 **Description:** Our [codeclimate](https://codeclimate.com/github/rubygems/rubygems.org) score is 3.21 GPA. We will mark this complete after you have solved at least three complain from codeclimate. [SearchesHelper](https://codeclimate.com/github/rubygems/rubygems.org/SearchesHelper) seems like an easy place to start. Click the :book: icon on the suggestion page to read further.
+
 **Prerequisites:** ruby, rails
+
 **Difficulty Level:**
+
 ### write a blog about your code in experience on rubygems.org
+
 **Description:** Our community would love to know about your adventures on rubygems.org. You can write about the tasks you fixed, things you learned in the process and your future plans. [Here](https://medium.com/@sonalkr132/rubygems-org-and-me-c38bf64b5ac9#.i5b9a7mu8) is one of our gsoc students talking about how he is going to change the world with metadata migration :bowtie:
+
 **Prerequisites:** You have fixed at least one othertask.
+
 **Difficulty Level:** easy
 
 ### A video tutorial explaining our self help changes
 
 **Description:** [rubygems.org has been pushing towards easier and less delayed help support](http://blog.rubygems.org/2016/05/20/rubygems-org-2016-push.html). We have already finalized one of our self help features. You will need to read PR [#1301](https://github.com/rubygems/rubygems.org/pull/1301). Make a video explaining our users how they can delete their user account and what will it do to their gems.
+
 **Prerequisites:** ruby, rails
+
 **Difficulty Level:** easy
+
 ### Research about css compressors #1469
 
 **Description:**

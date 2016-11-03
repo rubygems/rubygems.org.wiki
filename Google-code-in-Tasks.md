@@ -254,6 +254,7 @@ http://www.rubydoc.info/gems/statsd-instrument/2.0.10/StatsD%2FInstrument%3Astat
 **Description:** We are working on merging rubygems and bundler. checkout [rubygems/rubygems#1681](https://github.com/rubygems/rubygems/issues/1681). We expect you to write a script which will help us migrate issues and PRs from bundler/bundler to rubygems/rubygems. You can talk to @segiddins if you need help.
 
 **Prerequisites:** a scripting langauge, github
+
 **Difficulty Level:** medium
 
 **Categories:** Code

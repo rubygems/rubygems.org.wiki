@@ -1,5 +1,3 @@
-**THIS PAGE IS A WORK IN PROGESS** :warning: :construction:
-
 ## Statistics dashboard for Bundler, Ruby, and Rubygems versions
 
 **Description:** Read issue [#1335](https://github.com/rubygems/rubygems.org/issues/1335) and get yourself familiar with other existing implementations[1][2]. Take a look at PR [#1390](https://github.com/rubygems/rubygems.org/pull/1390). [We had a dashboard](https://metrics.librato.com/s/public/mv0aetg14?duration=86400&intercom=false), however it stopped working when we [migrated bundler-api into rubygems.org](https://github.com/rubygems/rubygems.org/pull/1225).

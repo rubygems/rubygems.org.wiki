@@ -5,6 +5,9 @@ To solve this, we store every .gem we need in a [separate repository](https://gi
 To update any gems in our bundle, we must follow specific steps. This should only be done by core team members with write access to the repository. Contributors may ignore these steps for local development.
 
 ## One time repository setup
+
+From the main rubygems.org repository:
+
 1. `git submodule init`
 2. `git submodule update`
 

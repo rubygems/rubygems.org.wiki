@@ -8,8 +8,8 @@ To update any gems in our bundle, we must follow specific steps. This should onl
 
 From the main rubygems.org repository:
 
-1. `git submodule init`
-2. `git submodule update`
+1. Run `git submodule init`
+2. Run `git submodule update`
 
 This will setup the git submodule and pull down the vendor repo.
 

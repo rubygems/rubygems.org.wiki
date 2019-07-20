@@ -5,6 +5,12 @@ There are a few select scenarios where a published gem could be yanked and your 
 
 We will use this wiki to document yanked gems, accounts locked along with the rationale for the action.
 
+## 20 July 2019
+* Account locked: homografo
+* Gems yanked: All gems where shaggy is the owner
+* Reason: 168 out of 226 gem names were invalid as per Levenshtein rule.
+* Related: https://gist.github.com/sonalkr132/0af1746c14b42a41e01d20fffbed585b
+
 ## 29 June 2019
 * Account locked: Shaggy
 * Gems yanked: All gems where shaggy is the owner

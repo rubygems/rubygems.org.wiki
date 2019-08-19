@@ -8,6 +8,7 @@ We will use this wiki to document yanked gems, accounts locked along with the ra
 ## 19 Aug 2019
 * Accounts locked: DavidSpade, Mclovin, mwmanning
 * Gem yanked: rest-client 1.6.13
+* Related: https://github.com/rubygems/rubygems.org/issues/2097
 
 script/yank_user Mclovin                                                                                                                                                                                                                                                                                                                             
 Yanking bitcoin_vanity: 4.3.3                                                                                                                                                                

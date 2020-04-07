@@ -4,6 +4,21 @@ There are a few select scenarios where a published gem could be yanked and your 
 * contains code for a malware
 
 We will use this wiki to document yanked gems, accounts locked along with the rationale for the action.
+
+## 7 April, 2020
+
+* Gem yanked: pp
+* Related: https://github.com/rubygems/rubygems.org/issues/1959
+```
+# ./script/yank_gem pp
+Yanking pp 
+** [Honeybadger] Initializing Honeybadger Error Tracker for Ruby. Ship it! version=4.6.0 framework=rails level=1 pid=1361
+Yanking pp
+  0.1.1
+NEWER VERSION AVAILABLE: Please upgrade to AWS SDK For Ruby V3
+Done.
+```
+
 ## 29 Oct 2019
 * Gem yanked: basic_authable
 * Related: https://help.rubygems.org/discussions/problems/37137

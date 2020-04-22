@@ -8,7 +8,7 @@ We will use this wiki to document yanked gems, accounts locked along with the ra
 ## 27 February, 2020
 
 * Accounts locked: PeterGibbons, JimCarrey
-* Gem yanked: https://gist.github.com/sonalkr132/f3990b8b6f9489d0af8c1905b617c8b3
+* Gem yanked: https://gist.github.com/colby-swandale/11dadff435b02f887fc68178cd4fb0dc
 
 ## 7 April, 2020
 

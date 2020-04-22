@@ -5,6 +5,11 @@ There are a few select scenarios where a published gem could be yanked and your 
 
 We will use this wiki to document yanked gems, accounts locked along with the rationale for the action.
 
+## 27 February, 2020
+
+* Accounts locked: PeterGibbons, JimCarrey
+* Gem yanked: https://gist.github.com/sonalkr132/f3990b8b6f9489d0af8c1905b617c8b3
+
 ## 7 April, 2020
 
 * Gem yanked: pp

@@ -1,1 +1,0 @@
-This has moved here: https://github.com/rubygems/rubygems-infrastructure/wiki/Deploys

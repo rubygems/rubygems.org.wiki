@@ -8,12 +8,12 @@ We will use this wiki to document yanked gems, accounts locked along with the ra
 ## 14 Dec, 2020
 * Account locked: Peter_Gibbons2
 * Gem yanked: https://rubygems.org/gems/pretty_color/versions/0.8.1
-* Reason: obfuscated code on beautification was matching known ransomware code https://github.com/365sec/twannacry/blob/master/wannacry.vbs
+* Reason: obfuscated code on beautification was matching malware code https://github.com/365sec/twannacry/blob/master/wannacry.vbs
 
 ## 08 Dec, 2020
 * Account locked: MikeJudge
 * Gem yanked: https://rubygems.org/gems/ruby-bitcoin/versions/0.0.20
-* Reason: obfuscated code on beautification was matching known ransomware code https://github.com/365sec/twannacry/blob/master/wannacry.vbs
+* Reason: obfuscated code on beautification was matching malware code https://github.com/365sec/twannacry/blob/master/wannacry.vbs
 
 ## 27 February, 2020
 
